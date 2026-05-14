@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workers Management</title>
+    <link rel="stylesheet" href="../CSS/Style.css">
+</head>
+<body>
+   <div class="layout">
+    <!--SIDEBAR--> 
+    <aside class="navs">
+    <h2>🏗️ System</h2>
+    <a href="Home.Html">Home</a>
+    <a href="Dashboard.Html">Dashboard</a>
+    <a href="Workers.Html">Workers</a>
+    <a href="Materials.Html">Materials</a>
+    <a href="Communication.Html">Communication</a>
+    <a href="Progress.Html">Progress</a>
+    <a href="Reports.Html">Reports</a>
+    <a href="Safety.Html">Safety</a></aside>
+    <!--MAIN CONTENT-->
+    <main class="main">
+        <h1>👨‍💼Workers Management</h1>
+    <!--SEARCH AND FILTER-->
+    <div class="controls">
+        <input type="text" id="search" placeholder="search worker">
+        <select id="filter">
+            <option value="all"> All Status</option>
+            <option value="Active">Active</option>
+            <option value="leave">On leave</option>
+            <option value="Off"> Off Duty</option>
+        </select>
+        <!--ADD WORKER FORM-->
+        <div class="form-box">
+            <h3>Add New Workers</h3>
+            <input type="text" id="Name" placeholder="Name">
+            <input type="text" id="role" placeholder="Role">
+            <input type="text" id="task" placeholder="Task">
+            <select id="status">
+                <option value="active">Active</option>
+                <option value="leave">On leave</option>
+                <option value="off">Off Duty</option>
+            </select>
+            <button onclick="addworker()">Add Worker</button>
+            <div>
+                <!--TABLE-->
+                <table id="worker table">
+                    <tr>
+                        <th>Name</th>
+                        <th> Role</th>
+                        <th>Task</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                    <tr>
+                        <td>Dorothy Alinatwe</td>
+                        <td>Engineer</td>
+                        <td>Site Supervision</td>
+                        <td><span class="status active">Active</span></td>
+                        <td><button onclick="deleteRow(this)">Delete</button></td>
+                    </tr>
+                    <tr>
+                       <td>Almah Molly</td>
+                        <td>Supervisor</td>
+                        <td>Material Check</td>
+                        <td><span class="status leave">On leave</span></td>
+                        <td><button onclick="deleteRow(this)">Delete</button></td>  
+                    </tr>
+                </table>
+            </main>
+            </div>
+            <script src="Workers.Html"></script>
+             <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-box">
+            <h2>Build Track System</h2>
+            <p>Smart Construction Site Management Platform.</p>
+            <p>Designed to improve construction site operation through efficient worker management, project monitoring, material tracking, safety reporting and real-time communication for modern construction projects.</p>
+            <p>Version 1.0</p></div>
+                <div class="footer-box">
+                <h3>Quick links</h3>
+                <ul>
+                     <li><a href="#">Home</a></li>
+                     <li><a href="#">Dashboard</a></li>
+                     <li><a href="#">Workers</a></li>
+                     <li><a href="#">Materials</a></li>
+                     <li><a href="#">Communication</a></li>
+                     <li><a href="#">Progress</a></li>
+                     <li><a href="#">Safety</a></li>
+                     <li><a href="#">Reports</a></li>
+                </ul>
+                    </div>
+                <!--CONTACT-->
+                <div class="footer-box">
+                    <h3>Contacts</h3>
+                    <p>Email: buildtract@gmail.com</p>
+                    <p>Phone: 0771211606/0764258242</p>
+                    <p>Kampala, Uganda</p>
+                </div>
+                <!--SAFETY-->
+                <div class="footer-box">
+                    <h3>Safety Notice</h3>
+                    <p>Always wear protective equipments.</p>
+                    <p>Report hazards immediately.</p>
+                    </div>
+                </div>
+            </div><hr>
+                    <!--LEFT SIDE-->
+                    <div class="footer-text">
+                        <div class="botton content">
+                        &copy; 2026 BuildTrack Construction Management System.<br>
+                        Enhancing efficiency, safety and coordination
+                        On modern construction site
+                        <!--RIGHT SIDE-->
+                        <div class="footer-socials">
+                            <a href="#">Instagram</a>
+                            <a href="#">Linkedin</a>
+                            <a href="#">Github</a>
+                        </div>
+                    </div>
+                    </div>
+    </footer>
+</body>
+</html>
